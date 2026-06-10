@@ -2,7 +2,6 @@
 import torch
 
 class Config:
-    # 路径配置
     api_url = "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
     api_key = ""
     model_name = "qwen2.5-7b-instruct"
